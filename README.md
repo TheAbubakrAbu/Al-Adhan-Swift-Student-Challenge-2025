@@ -4,6 +4,8 @@ This repository contains my **Swift Student Challenge 2025** submission: **Al-Ad
 
 This project is based on my iOS app, [**Al-Adhan | Prayer Times**](https://apps.apple.com/us/app/al-adhan-prayer-times/id6475015493?platform=iphone), and showcases my commitment to building ethical and user-friendly Islamic applications that respect privacy and enhance worship.  
 
+![Swift Student Challenge 2025 submission](https://img.shields.io/badge/Swift%20Student%20Challenge-2025%20Submission-F05138) ![Swift Playgrounds](https://img.shields.io/badge/Swift%20Playgrounds-F05138?logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?logo=swift&logoColor=white) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Al-Adhan-Swift-Student-Challenge-2025?color=97CA00)](LICENSE)
+
 Created by **Abubakr Elmallah.** Submitted in **February 2025**.
 
 <a href="https://apps.apple.com/us/app/al-adhan-prayer-times/id6475015493?platform=iphone">
